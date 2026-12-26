@@ -13,7 +13,7 @@ h6,
 
 #outer {
   background: #0F1217;
-  background-image: url("https://i.postimg.cc/wMKw91Q0/BG.png");
+  background-image: url("https://i.postimg.cc/XjqmcFGS/BG.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -62,7 +62,7 @@ h6,
   padding-top: 55px;
   padding-bottom: 55px;
   color: #272C38;
-  background: #171A1F url("https://i.postimg.cc/7hvKq5nF/Header.png");
+  background: #171A1F url("https://i.postimg.cc/4fyqbt7x/Header.png");
   background-attachment: fixed;
   background-position: center;
   background-size: cover;
@@ -118,7 +118,7 @@ h6,
 }
 
 #footer {
-  background: url("https://i.postimg.cc/hvF2KX13/Footer.png");
+  background: url("https://i.postimg.cc/54yTqvY1/Footer.png");
   background-size: cover;
   background-position-x: center;
   background-position-y: center;
@@ -355,7 +355,7 @@ fieldset fieldset {
 }
 
 .javascript .filters fieldset {
-  background-image: url("https://i.postimg.cc/wMKw91Q0/BG.png");
+  background-image: url("https://i.postimg.cc/XjqmcFGS/BG.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
